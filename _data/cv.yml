@@ -1,189 +1,124 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Fuzhu Ou (区富祝)
+  label: Postdoctoral Fellow & Associate Researcher
+  email: oufuzhu@scut.edu.cn
+  location: Guangzhou, China
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: >
+    Ph.D. in Applied Economics; Postdoctoral Fellow & Associate Researcher at the Institute for Public Policy (IPP), South China University of Technology. Research interests include Tech Finance and International Finance.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: fuzhuou
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Guangxi University
+        location: Nanning, China
+        area: Applied Economics (Finance)
+        studyType: Ph.D. (Combined Master–Ph.D. Track)
+        start_date: 2021-09
+        end_date: 2025-06
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Dissertation: 印尼金融结构变化对要素配置效率的影响研究 (The Impact of Indonesia's Financial Structure Changes on Factor Allocation Efficiency)"
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Guangxi University
+        location: Nanning, China
+        area: Applied Economics (Finance)
+        studyType: M.A. (Combined Master–Ph.D. Track)
+        start_date: 2019-09
+        end_date: 2021-06
+
+      - institution: Guangxi University
+        location: Nanning, China
+        area: Finance
+        studyType: B.A. (Experimental Class for Top Innovative Talents in International Finance)
+        start_date: 2015-09
+        end_date: 2019-06
+
+      - institution: Visiting & Exchange Programs
+        location: Indonesia & UK
+        area: Indonesian Language & Culture / ASEAN Studies / Financial English
+        studyType: Exchange
         highlights:
-          - Description 1.
-          - Description 2.
+          - Universitas Gadjah Mada (Indonesian Language and Culture Program)
+          - Universitas Indonesia (ASEAN Student Week Exchange Program)
+          - Swansea University (Financial English Program)
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Institute for Public Policy (IPP), South China University of Technology
+        position: Postdoctoral Fellow & Associate Researcher
+        location: Guangzhou, China
+        start_date: 2025-11
+        end_date: present
+        summary: Research on tech finance, capital allocation for AI competitiveness, and international finance.
+
+      - company: Guangxi University
+        position: Research Assistant & Academic Secretary
+        location: Nanning, China
+        start_date: 2019-12
+        end_date: 2024-01
         highlights:
-          - Relativity
-          - Description 2.
+          - Research Secretary, Secretariat of the Council, Collaborative Innovation Center for China–ASEAN Regional Development (2022-01 – 2024-01)
+          - Public Opinion Research Assistant, China–ASEAN Information Harbor Big Data Research Institute (2019-12 – 2020-10)
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+      - company: Country Risk Research Center, China Export & Credit Insurance Corporation (SINOSURE)
+        position: Research Intern (Indonesia Country Risk Analysis)
+        location: Beijing, China
+        start_date: 2018-07
+        end_date: 2018-08
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - name: "PI: Central Universities Basic Research Fund (Top Young Talent Cultivation Project) — Grant No. ONMS2615"
+        summary: "提升人工智能竞争力的资本配置机制与优化路径研究 (Capital Allocation Mechanisms and Optimization Paths for Enhancing AI Competitiveness), South China University of Technology."
+        start_date: 2026-08
+        end_date: 2027-12
+
+      - name: "PI: Key Project of National High-End Think Tank"
+        summary: "Funded by the National Office for Philosophy and Social Sciences (Completed)."
+
+      - name: "Co-Investigator: National & Ministerial Grants"
+        summary: "Key participant in major national and provincial research projects."
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - "National Social Science Fund Key Project (22AGJ014, 2022.09–2025.12, Rank 9): China–ASEAN Cooperation Mechanism under BRI and Uncertainty Shocks"
+          - "Ministry of Education Major Research Project (16JZD017, 2016.07–2021.12, Rank 13): Monetary Policy Regulation during Supply-Side Structural Reform"
+          - "National Social Science Fund Youth Project (17CJY055, 2017.06–2021.06, Rank 7): Constraints and Breakthroughs in China's Two-Way Financial Opening under BRI"
+          - "Ministry of Education Late-Stage Funded Project (22JHQ064, 2022.09–2023.05, Rank 5): China–ASEAN Financial Cooperation Research"
+          - "Guangxi Innovation-Driven Development Special Project (桂科AA18118054, 2018.12–2022.06): China–ASEAN Financial Cooperation Big Data Platform"
+          - "Guangxi Characteristic New Think Tank Alliance Key Project (GXZKLM-2020-04, 2020.06–2020.10, Rank 16): China–ASEAN Information Harbor Big Data Center"
+          - "Nanning Customs Commissioned Project (2020.11–2020.12): China–ASEAN Trade Index Research"
+          - "Industry & Municipal Entrusted Projects: Sinopec ASEAN Expansion (2022), Dezhou Municipal Government ASEAN Plan (2022), SINOSURE Southeast Asia Country Risk Reports (2020–2022)"
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Patents & Software Copyrights:
+      - name: Invention Patent & Software Copyrights
+        summary: Contributed to the China–ASEAN Information Harbor Big Data Platform and the China–ASEAN Trade Index (jointly commissioned by the General Administration of Customs and Guangxi Government).
+        highlights:
+          - "Invention Patent: 金融征信信息管理方法、装置、电子设备及存储介质 (ZL 2021 1 0550637.8, Rank 4/6)"
+          - "Software Copyright: 东盟金融测试应用商店平台 (2021SR0987415, Rank 3/5)"
+          - "Software Copyright: 区块链交互业务数据管理平台 (2021SR0798012, Rank 4/4)"
+          - "Software Copyright: 自主可控的企业征信区块链架构系统 (2022SR0284517, Rank 6/6)"
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Academic Conferences & Talks:
+      - name: Selected Conferences & Academic Sharing
+        highlights:
+          - "2026-06-18: SBA-IPP-CiMET Workshop — Who Finances the AI Future? Capital Allocation Regimes and the New Industrial Policy"
+          - "IPP Academic Sharing Series (Session 29): LLM+Agent 如何拓展公共政策研究边际? (How LLM+Agent Expands the Frontier of Public Policy Research)"
+          - "IPP Academic Sharing Series (Session 11): Capital Structure and Technological Progress Paths in U.S.–China AI Competition"
+          - "2023-10-14: China–ASEAN University Think Tank Alliance Forum — RCEP与中国—东盟金融合作：结构体系的对接和要素分工深化"
+
+    Skills:
+      - name: AI Agents & Programming
+        icon: fa-solid fa-code
+        keywords: "Claude Code, Antigravity CLI, Codex, Python, Stata, LaTeX, Docker, Git, SQLite, Machine Learning, Data Science"
+
+    Languages:
+      - name: Chinese
+        summary: "Native"
+      - name: English
+        summary: "Fluent"
+      - name: Indonesian
+        summary: "Working / Third Language"
+
+    Certificates:
+      - name: Securities Practitioner Qualification Certificate (证券从业资格证)
+        icon: fa-solid fa-certificate
