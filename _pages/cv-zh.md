@@ -3,10 +3,12 @@ layout: page
 permalink: /cv-zh/
 title: 个人简历
 nav: false
-description: '区富祝（Fuzhu Ou）学术简历。语言：<a href="/cv/">English</a> | 中文版'
+description: 区富祝（Fuzhu Ou）学术简历。
 toc:
   sidebar: left
 ---
+
+{% include cv_lang_switch.liquid %}
 
 ## 个人简介
 
