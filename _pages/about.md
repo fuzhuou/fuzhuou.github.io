@@ -7,7 +7,7 @@ subtitle: >
 
 profile:
   align: right
-  image: git_pic.png
+  image: IMG_2404.png
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Institute for Public Policy (IPP)</p>

@@ -9,7 +9,7 @@ subtitle: >
 
 profile:
   align: right
-  image: git_pic.png
+  image: IMG_2404.png
   image_circular: false
   more_info: >
     <p>华南理工大学公共政策研究院</p>
