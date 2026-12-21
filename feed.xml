@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://fuzhuou.github.io/feed.xml" rel="self" type="application/atom+xml"/><link href="https://fuzhuou.github.io/" rel="alternate" type="text/html" hreflang="en"/><updated>2026-12-21T18:21:58+00:00</updated><id>https://fuzhuou.github.io/feed.xml</id><title type="html">blank</title><subtitle>Personal academic homepage of Fuzhu Ou (区富祝), Postdoctoral Fellow &amp; Associate Researcher at the Institute for Public Policy (IPP), South China University of Technology. </subtitle><entry><title type="html">浅谈AI时代的智库研究何去何从</title><link href="https://fuzhuou.github.io/blog/2026/ai-era-think-tank-research/" rel="alternate" type="text/html" title="浅谈AI时代的智库研究何去何从"/><published>2026-12-21T02:00:00+00:00</published><updated>2026-12-21T02:00:00+00:00</updated><id>https://fuzhuou.github.io/blog/2026/ai-era-think-tank-research</id><content type="html" xml:base="https://fuzhuou.github.io/blog/2026/ai-era-think-tank-research/"><![CDATA[<style>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://fuzhuou.github.io/feed.xml" rel="self" type="application/atom+xml"/><link href="https://fuzhuou.github.io/" rel="alternate" type="text/html" hreflang="en"/><updated>2026-12-21T18:29:21+00:00</updated><id>https://fuzhuou.github.io/feed.xml</id><title type="html">blank</title><subtitle>Personal academic homepage of Fuzhu Ou (区富祝), Postdoctoral Fellow &amp; Associate Researcher at the Institute for Public Policy (IPP), South China University of Technology. </subtitle><entry><title type="html">浅谈AI时代的智库研究何去何从</title><link href="https://fuzhuou.github.io/blog/2026/ai-era-think-tank-research/" rel="alternate" type="text/html" title="浅谈AI时代的智库研究何去何从"/><published>2026-12-21T02:00:00+00:00</published><updated>2026-12-21T02:00:00+00:00</updated><id>https://fuzhuou.github.io/blog/2026/ai-era-think-tank-research</id><content type="html" xml:base="https://fuzhuou.github.io/blog/2026/ai-era-think-tank-research/"><![CDATA[<style>
 .editorial-article {
   font-size: 1.04rem;
   line-height: 1.88;
@@ -12,7 +12,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-top: 3px solid #e3120b;
+  border-top: 3px solid var(--global-theme-color);
   border-bottom: 1px solid var(--global-divider-color);
   padding: 0.55rem 0;
   margin-bottom: 1.4rem;
@@ -20,7 +20,7 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #e3120b;
+  color: var(--global-theme-color);
 }
 
 .editorial-kicker-meta {
@@ -54,7 +54,7 @@
 
 .editorial-stat-card {
   background: var(--global-card-bg-color, rgba(128, 128, 128, 0.06));
-  border-top: 3px solid #e3120b;
+  border-top: 3px solid var(--global-theme-color);
   border-radius: 0 0 4px 4px;
   padding: 0.9rem 0.85rem;
   text-align: left;
@@ -64,7 +64,7 @@
   font-size: 1.55rem;
   font-weight: 800;
   line-height: 1.2;
-  color: #e3120b;
+  color: var(--global-theme-color);
   margin-bottom: 0.3rem;
 }
 
@@ -96,7 +96,7 @@
   left: 0;
   width: 38px;
   height: 3px;
-  background-color: #e3120b;
+  background-color: var(--global-theme-color);
 }
 
 .editorial-article h3 {
@@ -108,8 +108,9 @@
 }
 
 .editorial-article blockquote {
-  border-left: 3.5px solid #e3120b;
-  background: rgba(227, 18, 11, 0.045);
+  border-left: 3.5px solid var(--global-theme-color);
+  background: var(--global-card-bg-color, rgba(128, 128, 128, 0.06));
+  background: color-mix(in srgb, var(--global-theme-color) 6%, transparent);
   padding: 1rem 1.3rem;
   margin: 1.8rem 0;
   border-radius: 0 6px 6px 0;
@@ -143,7 +144,7 @@
   width: 100%;
   margin: 1.8rem 0;
   border-collapse: collapse;
-  border-top: 2.5px solid #e3120b;
+  border-top: 2.5px solid var(--global-theme-color);
   border-bottom: 1.5px solid var(--global-divider-color);
   font-size: 0.94rem;
   line-height: 1.65;

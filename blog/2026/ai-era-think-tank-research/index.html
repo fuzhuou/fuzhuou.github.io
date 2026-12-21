@@ -18,7 +18,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-top: 3px solid #e3120b;
+  border-top: 3px solid var(--global-theme-color);
   border-bottom: 1px solid var(--global-divider-color);
   padding: 0.55rem 0;
   margin-bottom: 1.4rem;
@@ -26,7 +26,7 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #e3120b;
+  color: var(--global-theme-color);
 }
 
 .editorial-kicker-meta {
@@ -60,7 +60,7 @@
 
 .editorial-stat-card {
   background: var(--global-card-bg-color, rgba(128, 128, 128, 0.06));
-  border-top: 3px solid #e3120b;
+  border-top: 3px solid var(--global-theme-color);
   border-radius: 0 0 4px 4px;
   padding: 0.9rem 0.85rem;
   text-align: left;
@@ -70,7 +70,7 @@
   font-size: 1.55rem;
   font-weight: 800;
   line-height: 1.2;
-  color: #e3120b;
+  color: var(--global-theme-color);
   margin-bottom: 0.3rem;
 }
 
@@ -102,7 +102,7 @@
   left: 0;
   width: 38px;
   height: 3px;
-  background-color: #e3120b;
+  background-color: var(--global-theme-color);
 }
 
 .editorial-article h3 {
@@ -114,8 +114,9 @@
 }
 
 .editorial-article blockquote {
-  border-left: 3.5px solid #e3120b;
-  background: rgba(227, 18, 11, 0.045);
+  border-left: 3.5px solid var(--global-theme-color);
+  background: var(--global-card-bg-color, rgba(128, 128, 128, 0.06));
+  background: color-mix(in srgb, var(--global-theme-color) 6%, transparent);
   padding: 1rem 1.3rem;
   margin: 1.8rem 0;
   border-radius: 0 6px 6px 0;
@@ -149,7 +150,7 @@
   width: 100%;
   margin: 1.8rem 0;
   border-collapse: collapse;
-  border-top: 2.5px solid #e3120b;
+  border-top: 2.5px solid var(--global-theme-color);
   border-bottom: 1.5px solid var(--global-divider-color);
   font-size: 0.94rem;
   line-height: 1.65;
