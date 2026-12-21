@@ -89,3 +89,12 @@ All seven `test/integration_*.sh` scripts are gated by `unit-tests.yml`; run the
 - `.agents/skills/al-folio-bootstrap/SKILL.md` — new-site setup workflow.
 - `.agents/skills/al-folio-v1-migration/SKILL.md` — customized-fork migration and override drift auditing.
 - `.codex/skills` and `.claude/skills` are symlinks to `.agents/skills` for agent-specific discovery.
+
+## Site-Specific Conventions (`fuzhuou.github.io`)
+
+- **Original Blog Posts (non-redirect)**: Every directly authored blog post in `_posts/` (i.e., without `redirect:` in frontmatter) MUST follow the magazine-style editorial layout used in `_posts/2026-12-21-ai-era-think-tank-research.md`:
+  - Include `{% include editorial_article_style.liquid %}` and wrap the body in `<div class="editorial-article" markdown="1">...</div>`.
+  - Use `.editorial-kicker` (category + reading time), `.editorial-standfirst` (lead summary), `.editorial-stat-grid` / `.editorial-stat-card` (when key quantitative metrics exist), `blockquote` pull-quotes, clean Markdown tables, `.editorial-colophon` (notes/acknowledgements), and `.editorial-refs` (linked references).
+  - All accent colors MUST use `var(--global-theme-color)` so both light and dark modes match the homepage palette.
+- **Reprinted Posts (`redirect:`)**: Keep WeChat/external reprints as lightweight redirect stubs.
+- **Bilingual CV**: Keep `/cv/` (English) and `/cv-zh/` (Chinese) synced with the top-right `_includes/cv_lang_switch.liquid` switcher.
