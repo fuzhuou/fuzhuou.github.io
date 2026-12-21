@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://fuzhuou.github.io/sitemap.xml
